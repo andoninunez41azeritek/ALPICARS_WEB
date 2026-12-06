@@ -153,6 +153,9 @@ export default function Footer() {
             <a href={`mailto:${config.email}`}>{config.email}</a>
           </p>
           <p>
+            <a href={`tel:+${config.whatsappNumber}`}>{config.phoneDisplay}</a>
+          </p>
+          <p>
             <a href={wa} target="_blank" rel="noopener noreferrer">
               WhatsApp
             </a>

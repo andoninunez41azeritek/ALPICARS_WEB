@@ -71,7 +71,7 @@ const jsonLd = {
         "Inspección de coches de ocasión",
         "Matriculación de vehículos importados en España",
       ],
-      contactPoint: { "@type": "ContactPoint", contactType: "customer service", email: config.email, availableLanguage: ["es", "de"] },
+      contactPoint: { "@type": "ContactPoint", contactType: "customer service", email: config.email, telephone: config.phoneDisplay, availableLanguage: ["es", "de"] },
     },
     {
       "@type": "WebSite",
