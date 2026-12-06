@@ -57,7 +57,7 @@ const eu = {
   route: {
     title: "Alemaniatik eta Suitzatik zure ateraino",
     lead: "Ez gaude garraiolarien menpe: gure taldeko gidari batek ekartzen du zure autoa errepidez, bidaia osoan arrisku guztien aurkako aseguruarekin.",
-    photoNote: "Autobidea Suitzan. Gure gidariek auto bakoitza errepidez ekartzen dute Espainiaraino.",
+    photoNote: "Zürich, bidaia hasten den lekua. Gure gidariek auto bakoitza errepidez ekartzen dute Espainiaraino.",
     pick: "Non ematen dizugu?",
     cpLabel: "Idatzi zure posta-kodea",
     cpPlaceholder: "Adib.: 20001",

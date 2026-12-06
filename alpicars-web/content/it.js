@@ -57,7 +57,7 @@ const it = {
   route: {
     title: "Dalla Germania e dalla Svizzera fino alla tua porta",
     lead: "Non dipendiamo da trasportatori: un autista del nostro team porta la tua auto su strada, con assicurazione kasko per tutto il viaggio.",
-    photoNote: "Autostrada in Svizzera. I nostri autisti portano ogni auto su strada fino in Spagna.",
+    photoNote: "Zurigo, dove inizia il viaggio. I nostri autisti portano ogni auto su strada fino in Spagna.",
     pick: "Dove te la consegniamo?",
     cpLabel: "Inserisci il tuo codice postale",
     cpPlaceholder: "Es.: 28001",

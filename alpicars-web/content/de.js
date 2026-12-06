@@ -57,7 +57,7 @@ const de = {
   route: {
     title: "Von Deutschland und der Schweiz bis vor Ihre Tür",
     lead: "Wir sind nicht auf Transportunternehmen angewiesen: Ein Fahrer aus unserem Team bringt Ihr Auto auf eigener Achse, während der ganzen Fahrt vollkaskoversichert.",
-    photoNote: "Autobahn in der Schweiz. Unsere Fahrer bringen jedes Auto auf eigener Achse nach Spanien.",
+    photoNote: "Zürich, wo die Reise beginnt. Unsere Fahrer bringen jedes Auto auf eigener Achse nach Spanien.",
     pick: "Wohin sollen wir es liefern?",
     cpLabel: "Geben Sie Ihre Postleitzahl ein",
     cpPlaceholder: "z. B. 28001",

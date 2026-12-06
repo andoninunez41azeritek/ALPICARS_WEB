@@ -62,7 +62,7 @@ const es = {
     title: "De Alemania y Suiza a tu puerta",
     lead:
       "No dependemos de agencias de transporte: un conductor de nuestro equipo trae tu coche rodando, con seguro a todo riesgo durante todo el trayecto.",
-    photoNote: "Autopista en Suiza. Nuestros conductores traen cada coche rodando hasta España.",
+    photoNote: "Zúrich, donde empieza el viaje. Nuestros conductores traen cada coche rodando hasta España.",
     pick: "¿Dónde te lo entregamos?",
     cpLabel: "Escribe tu código postal",
     cpPlaceholder: "Ej.: 28001",

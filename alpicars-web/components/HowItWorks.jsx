@@ -98,7 +98,7 @@ export default function HowItWorks() {
         <p className="lead reveal" style={{ "--d": "60ms" }}>{r.lead}</p>
 
         <figure className="how-photo reveal" style={{ "--d": "120ms" }}>
-          <Image src={photos.autobahn.src} alt={photos.autobahn.alt} sizes="(max-width: 760px) 100vw, 720px" />
+          <Image src={photos.tranvia.src} alt={photos.tranvia.alt} sizes="(max-width: 760px) 100vw, 720px" />
           <figcaption>{r.photoNote}</figcaption>
         </figure>
 

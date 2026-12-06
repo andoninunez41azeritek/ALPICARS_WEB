@@ -57,7 +57,7 @@ const fr = {
   route: {
     title: "D'Allemagne et de Suisse jusqu'à votre porte",
     lead: "Nous ne dépendons pas de transporteurs : un chauffeur de notre équipe ramène votre voiture par la route, assurée tous risques pendant tout le trajet.",
-    photoNote: "Autoroute en Suisse. Nos chauffeurs ramènent chaque voiture par la route jusqu'en Espagne.",
+    photoNote: "Zurich, où commence le voyage. Nos chauffeurs ramènent chaque voiture par la route jusqu'en Espagne.",
     pick: "Où vous la livrons-nous ?",
     cpLabel: "Saisissez votre code postal",
     cpPlaceholder: "Ex. : 28001",

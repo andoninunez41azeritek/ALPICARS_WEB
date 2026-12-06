@@ -57,7 +57,7 @@ const en = {
   route: {
     title: "From Germany and Switzerland to your door",
     lead: "We do not rely on transport companies: a driver from our team brings your car by road, fully insured for the whole journey.",
-    photoNote: "Motorway in Switzerland. Our drivers bring every car to Spain by road.",
+    photoNote: "Zurich, where the journey starts. Our drivers bring every car to Spain by road.",
     pick: "Where should we deliver it?",
     cpLabel: "Enter your postcode",
     cpPlaceholder: "E.g. 28001",

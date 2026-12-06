@@ -11,7 +11,6 @@ import porsche911 from "../public/img/porsche-911.jpg";
 import audiRs6 from "../public/img/audi-rs6.jpg";
 import rangeRover from "../public/img/range-rover.jpg";
 import zurichLimmat from "../public/img/zurich-limmat.jpg";
-import autobahn from "../public/img/autobahn-suiza.jpg";
 import zurichTranvia from "../public/img/zurich-tranvia.jpg";
 
 const BY_SA_4 = { license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0" };
@@ -28,14 +27,7 @@ const photos = {
     alt: "Tranvía en la Bahnhofstrasse de Zúrich bajo una bandera suiza al atardecer",
     own: true,
   },
-  autobahn: {
-    src: autobahn,
-    alt: "Autopista en Suiza entre montañas, con un camión en el carril derecho",
-    by: "Gabriel Rinaldi",
-    page: "https://commons.wikimedia.org/wiki/File:Die_Autobahn_in_der_Schweiz.JPG",
-    license: "CC BY-SA 3.0",
-    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-  },
+
   golf: {
     src: golf,
     alt: "Volkswagen Golf R blanco en el salón Auto Zürich",
