@@ -89,7 +89,7 @@ const it = {
       "Avere un team proprio in Svizzera e parlare tedesco fa la differenza: andiamo a vedere le auto di persona e trattiamo direttamente con concessionari e privati svizzeri e tedeschi.",
       "Comprare un'auto all'estero può preoccupare. Per questo seguiamo tutto il processo, dalla verifica sul posto alla revisione in Spagna, con trasparenza e sicurezza.",
     ],
-    photoNote: "Il Reno a Basilea, il confine dove si uniscono tutti i nostri percorsi prima di scendere verso la Spagna.",
+    photoNote: "Zurigo, dove ha sede AlpiCars: il fiume Limmat e il centro storico.",
     facts: [
       { label: "Sede", value: "Svizzera" },
       { label: "Mercati", value: "Svizzera e Germania" },

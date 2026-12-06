@@ -207,7 +207,7 @@ export default function Footer() {
       <details className="ft-credits">
         <summary>{f.creditsTitle}</summary>
         {f.credits}{" "}
-        {Object.entries(photos).map(([k, p], i, all) => (
+        {Object.entries(photos).filter(([, p]) => !p.own).map(([k, p], i, all) => (
           <span key={k}>
             <a href={p.page} target="_blank" rel="noopener noreferrer">
               {f.photoTitles[k]}

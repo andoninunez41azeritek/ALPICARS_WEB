@@ -89,7 +89,7 @@ const de = {
       "Ein eigenes Team in der Schweiz und Deutschkenntnisse machen den Unterschied: Wir sehen uns die Autos persönlich an und verhandeln direkt mit Schweizer und deutschen Händlern und Privatverkäufern.",
       "Ein Autokauf im Ausland kann verunsichern. Deshalb übernehmen wir den gesamten Prozess, von der Prüfung vor Ort bis zur ITV in Spanien, und machen ihn transparent und sicher.",
     ],
-    photoNote: "Der Rhein in Basel, die Grenze, an der alle unsere Routen zusammenlaufen, bevor es nach Spanien geht.",
+    photoNote: "Zürich, wo AlpiCars zu Hause ist: die Limmat und die Altstadt.",
     facts: [
       { label: "Sitz", value: "Schweiz" },
       { label: "Märkte", value: "Schweiz und Deutschland" },

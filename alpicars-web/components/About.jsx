@@ -22,7 +22,7 @@ export default function About() {
 
       <div className="about-board">
         <figure className="about-photo reveal" style={{ "--d": "120ms" }}>
-          <Image src={photos.basilea.src} alt={photos.basilea.alt} sizes="(max-width: 760px) 100vw, 460px" />
+          <Image src={photos.limmat.src} alt={photos.limmat.alt} sizes="(max-width: 760px) 100vw, 460px" />
           <figcaption>{a.photoNote}</figcaption>
         </figure>
 

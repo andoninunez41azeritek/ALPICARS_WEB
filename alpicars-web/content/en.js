@@ -89,7 +89,7 @@ const en = {
       "Having our own team in Switzerland and speaking German makes the difference: we go to see the cars in person and negotiate directly with Swiss and German dealers and private sellers.",
       "Buying a car abroad can feel uncertain. That is why we take care of the whole process, from the check at the source to the MOT in Spain, and make it transparent and safe.",
     ],
-    photoNote: "The Rhine in Basel, the border where all our routes meet before heading to Spain.",
+    photoNote: "Zurich, home of AlpiCars: the Limmat river and the old town.",
     facts: [
       { label: "Base", value: "Switzerland" },
       { label: "Markets", value: "Switzerland and Germany" },

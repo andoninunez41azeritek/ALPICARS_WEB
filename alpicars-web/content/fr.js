@@ -89,7 +89,7 @@ const fr = {
       "Avoir notre propre équipe en Suisse et parler allemand fait la différence : nous allons voir les voitures en personne et négocions directement avec les concessionnaires et particuliers suisses et allemands.",
       "Acheter une voiture à l'étranger peut inquiéter. C'est pourquoi nous prenons en charge tout le processus, de la vérification sur place au contrôle technique en Espagne, en toute transparence et sécurité.",
     ],
-    photoNote: "Le Rhin à Bâle, la frontière où se rejoignent tous nos itinéraires avant de descendre vers l'Espagne.",
+    photoNote: "Zurich, où se trouve AlpiCars : la Limmat et la vieille ville.",
     facts: [
       { label: "Base", value: "Suisse" },
       { label: "Marchés", value: "Suisse et Allemagne" },

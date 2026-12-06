@@ -57,7 +57,7 @@ export default function Banner() {
       </div>
 
       <a className="tile tile-shop reveal" style={{ "--d": "200ms" }} href={config.shopUrl}>
-        <Image className="tile-img" src={photos.detalle.src} alt={photos.detalle.alt} sizes="(max-width: 760px) 50vw, 30vw" />
+        <Image className="tile-img" src={photos.tranvia.src} alt={photos.tranvia.alt} sizes="(max-width: 760px) 50vw, 30vw" />
         <span className="shop-copy">
           <span className="tile-title">{b.shop.title}</span>
           <span className="tile-text">{b.shop.text}</span>

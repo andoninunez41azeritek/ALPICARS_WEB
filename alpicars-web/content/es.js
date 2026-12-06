@@ -111,7 +111,7 @@ const es = {
       "Tener equipo propio en Suiza y dominar el alemán marca la diferencia: acudimos a ver los coches en persona y negociamos directamente con concesionarios y particulares suizos y alemanes.",
       "Comprar un coche en el extranjero puede generar incertidumbre. Por eso asumimos el proceso entero, desde la verificación en origen hasta la ITV en España, y lo convertimos en una experiencia transparente y segura.",
     ],
-    photoNote: "El Rin en Basilea, la frontera donde se juntan todas nuestras rutas antes de bajar a España.",
+    photoNote: "Zúrich, donde está AlpiCars: el río Limmat y el casco antiguo.",
     facts: [
       { label: "Base", value: "Suiza" },
       { label: "Mercados", value: "Suiza y Alemania" },

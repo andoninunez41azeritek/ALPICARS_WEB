@@ -89,7 +89,7 @@ const eu = {
       "Suitzan gure talde propioa izateak eta alemanez hitz egiteak alde handia egiten du: autoak aurrez aurre ikustera joaten gara eta Suitzako eta Alemaniako kontzesionario eta partikularrekin zuzenean negoziatzen dugu.",
       "Atzerrian auto bat erosteak kezka sor dezake. Horregatik, prozesu osoaz arduratzen gara, bertako egiaztapenetik Espainiako IATraino, gardentasunez eta segurtasunez.",
     ],
-    photoNote: "Rhin ibaia Basilean, gure ibilbide guztiak elkartzen diren muga, Espainiarantz jaitsi aurretik.",
+    photoNote: "Zürich, AlpiCars dagoen hiria: Limmat ibaia eta alde zaharra.",
     facts: [
       { label: "Egoitza", value: "Suitza" },
       { label: "Merkatuak", value: "Suitza eta Alemania" },

@@ -10,19 +10,23 @@ import mercedesC from "../public/img/mercedes-c.jpg";
 import porsche911 from "../public/img/porsche-911.jpg";
 import audiRs6 from "../public/img/audi-rs6.jpg";
 import rangeRover from "../public/img/range-rover.jpg";
-import basilea from "../public/img/basilea.jpg";
+import zurichLimmat from "../public/img/zurich-limmat.jpg";
 import autobahn from "../public/img/autobahn-suiza.jpg";
-import detalle from "../public/img/detalle.jpg";
+import zurichTranvia from "../public/img/zurich-tranvia.jpg";
 
 const BY_SA_4 = { license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0" };
 
 const photos = {
-  basilea: {
-    src: basilea,
-    alt: "El Rin a su paso por Basilea, con el casco antiguo en la orilla",
-    by: "WikiEuropian",
-    page: "https://commons.wikimedia.org/wiki/File:Der_Rhein_in_Basel.jpg",
-    ...BY_SA_4,
+  // Fotos propias de AlpiCars (Zúrich): no necesitan crédito
+  limmat: {
+    src: zurichLimmat,
+    alt: "El río Limmat en Zúrich, con el casco antiguo y las torres de las iglesias al fondo",
+    own: true,
+  },
+  tranvia: {
+    src: zurichTranvia,
+    alt: "Tranvía en la Bahnhofstrasse de Zúrich bajo una bandera suiza al atardecer",
+    own: true,
   },
   autobahn: {
     src: autobahn,
@@ -31,13 +35,6 @@ const photos = {
     page: "https://commons.wikimedia.org/wiki/File:Die_Autobahn_in_der_Schweiz.JPG",
     license: "CC BY-SA 3.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
-  },
-  detalle: {
-    src: detalle,
-    alt: "Piloto trasero de un Mercedes-Benz Clase C Cabrio negro recién pulido",
-    by: "Dietmar Rabich",
-    page: "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Beresa,_Mercedes-Benz_C-Klasse_Cabrio_--_2018_--_1757.jpg",
-    ...BY_SA_4,
   },
   golf: {
     src: golf,
