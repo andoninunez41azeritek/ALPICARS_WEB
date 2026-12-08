@@ -11,10 +11,10 @@ const config = {
   sameAs: [],
   slogan: "Ingeniería alemana, precisión suiza, garaje español.",
 
-  // Número de WhatsApp y teléfono de la web, en formato internacional, sin "+" ni espacios (+34 608 53 53 95)
-  whatsappNumber: "34608535395",
+  // Número de WhatsApp y teléfono de la web, en formato internacional, sin "+" ni espacios (+41 78 626 24 42)
+  whatsappNumber: "41786262442",
   // El mismo número, tal como se muestra a la gente
-  phoneDisplay: "+34 608 53 53 95",
+  phoneDisplay: "+41 78 626 24 42",
   // Mensaje que se escribe solo al abrir WhatsApp (el de cada idioma está en content/<idioma>.js → whatsappText)
   whatsappText: "Buenos días. Les escribo desde la web de AlpiCars: me gustaría recibir información y un presupuesto para importar un vehículo. Gracias.",
 
