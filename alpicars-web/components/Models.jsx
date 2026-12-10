@@ -38,7 +38,7 @@ export default function Models() {
               <li key={car.name} className="model reveal" style={{ "--d": `${Math.min(i, 3) * 80}ms` }}>
                 {photo && (
                   <figure className="model-photo">
-                    <Image src={photo.src} alt={photo.alt} sizes="(max-width: 760px) 100vw, 40vw" />
+                    <Image src={photo.src} alt={photo.alt} sizes="(max-width: 760px) 100vw, 40vw" {...(photo.remote ? { fill: true } : {})} />
                   </figure>
                 )}
                 <div className="model-body">

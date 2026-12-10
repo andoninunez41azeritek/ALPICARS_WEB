@@ -485,13 +485,13 @@ const en = {
     guides: "Import guides",
     cities: "Import to your city",
     creditsTitle: "Photo credits",
-    credits: "Photos from Wikimedia Commons, under a free licence:",
+    credits: "Model photos from Unsplash:",
     mapCredit: "Map: Natural Earth.",
     photoTitles: {
       basilea: "The Rhine in Basel",
       autobahn: "Motorway in Switzerland",
       detalle: "Mercedes-Benz C-Class Cabriolet",
-      mercedes: "Mercedes-Benz C-Class",
+      mercedes: "Mercedes-AMG GLC Coupé",
     },
   },
 };

@@ -15,6 +15,8 @@ const securityHeaders = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Fotos de los modelos servidas desde Unsplash (se optimizan en Vercel)
+  images: { remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }] },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

@@ -485,13 +485,13 @@ const eu = {
     guides: "Inportazio-gidak",
     cities: "Inportatu zure hirira",
     creditsTitle: "Argazkien kredituak",
-    credits: "Wikimedia Commons-eko argazkiak, lizentzia librearekin:",
+    credits: "Modeloen argazkiak, Unsplash-etik:",
     mapCredit: "Mapa: Natural Earth.",
     photoTitles: {
       basilea: "Rhin ibaia Basilean",
       autobahn: "Autobidea Suitzan",
       detalle: "Mercedes-Benz C Klasea Kabrioleta",
-      mercedes: "Mercedes-Benz C Klasea",
+      mercedes: "Mercedes-AMG GLC Coupé",
     },
   },
 };

@@ -485,13 +485,13 @@ const fr = {
     guides: "Guides d'importation",
     cities: "Importer dans votre ville",
     creditsTitle: "Crédits photos",
-    credits: "Photos de Wikimedia Commons, sous licence libre :",
+    credits: "Photos des modèles sur Unsplash :",
     mapCredit: "Carte : Natural Earth.",
     photoTitles: {
       basilea: "Le Rhin à Bâle",
       autobahn: "Autoroute en Suisse",
       detalle: "Mercedes-Benz Classe C Cabriolet",
-      mercedes: "Mercedes-Benz Classe C",
+      mercedes: "Mercedes-AMG GLC Coupé",
     },
   },
 };

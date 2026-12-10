@@ -485,13 +485,13 @@ const it = {
     guides: "Guide all'importazione",
     cities: "Importa nella tua città",
     creditsTitle: "Crediti fotografici",
-    credits: "Foto da Wikimedia Commons, con licenza libera:",
+    credits: "Foto dei modelli da Unsplash:",
     mapCredit: "Mappa: Natural Earth.",
     photoTitles: {
       basilea: "Il Reno a Basilea",
       autobahn: "Autostrada in Svizzera",
       detalle: "Mercedes-Benz Classe C Cabriolet",
-      mercedes: "Mercedes-Benz Classe C",
+      mercedes: "Mercedes-AMG GLC Coupé",
     },
   },
 };

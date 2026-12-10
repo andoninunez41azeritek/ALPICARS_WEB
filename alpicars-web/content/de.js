@@ -485,13 +485,13 @@ const de = {
     guides: "Import-Ratgeber",
     cities: "Import in Ihre Stadt",
     creditsTitle: "Bildnachweise",
-    credits: "Fotos von Wikimedia Commons, unter freier Lizenz:",
+    credits: "Fotos der Modelle von Unsplash:",
     mapCredit: "Karte: Natural Earth.",
     photoTitles: {
       basilea: "Der Rhein in Basel",
       autobahn: "Autobahn in der Schweiz",
       detalle: "Mercedes-Benz C-Klasse Cabrio",
-      mercedes: "Mercedes-Benz C-Klasse",
+      mercedes: "Mercedes-AMG GLC Coupé",
     },
   },
 };
